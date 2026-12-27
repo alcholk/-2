@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         AO3 章节配乐与浮动歌词
 // @namespace    chapter-studio/alcholk/-2/chapter-reader.user.js
-// @version      1.14.1
+// @version      1.14.2
 // @description  章节配乐与浮动歌词，支持按曲目和歌词行设置文字样式、光晕与逐字微颤。支持正文触发、照片和游动金鱼。
 // @match        https://archiveofourown.org/works/*
 // @match        https://www.ao3-cn.com/works/*
@@ -26,7 +26,7 @@
       "title": "雨夜翻书",
       "audio": "音乐/雨夜翻书.mp3",
       "lyrics": "音乐/雨夜翻书.lrc",
-      "triggerText": "欲望压抑的尽头只有爆发。",
+      "triggerText": "",
       "triggerZone": {
         "width": 100,
         "height": 30
