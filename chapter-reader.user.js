@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         AO3 章节配乐与浮动歌词
 // @namespace    chapter-studio/alcholk/-2/chapter-reader.user.js
-// @version      1.14.5
+// @version      1.14.6
 // @description  章节配乐与浮动歌词，支持按曲目和歌词行设置文字样式、光晕与逐字微颤。支持正文触发、照片和游动金鱼。
 // @match        https://archiveofourown.org/works/*
 // @match        https://www.ao3-cn.com/works/*
@@ -21,40 +21,48 @@
 
   // AO3 preset editor format 5
   const CHAPTERS = {
-    "/works/96679441": [
-      {
-        "id": "0ead3f17-b286-4230-b174-e72678cf7cad",
-        "title": "Solid Dance",
-        "audio": "音乐/Solid Dance.mp3",
-        "lyrics": "音乐/Solid Dance.lrc",
-        "triggerText": "",
-        "triggerZone": {
-          "width": 100,
-          "height": 100
-        },
-        "lyricEffects": {
-          "glowColor": "#000000",
-          "glowIntensity": 100,
-          "shakeAmplitude": 0.2,
-          "shakeFrequency": 1.5,
-          "textColor": "#dd4b4b",
-          "bold": true,
-          "italic": false,
-          "size": 105
-        }
+    "/works/96679441": {
+      "id": "0ead3f17-b286-4230-b174-e72678cf7cad",
+      "title": "Solid Dance",
+      "audio": "音乐/Solid Dance.mp3",
+      "lyrics": "音乐/Solid Dance.lrc",
+      "triggerText": "",
+      "triggerZone": {
+        "width": 100,
+        "height": 100
       },
-      {
-        "id": "8f3860d3-8c0f-4089-bc2c-9cfbe96a7e33",
-        "title": "雨夜翻书",
-        "audio": "音乐/雨夜翻书（版本2）.mp3",
-        "lyrics": "音乐/雨夜翻书（版本2）.lrc",
-        "triggerText": "",
-        "triggerZone": {
-          "width": 100,
-          "height": 30
-        }
+      "lyricEffects": {
+        "glowColor": "#000000",
+        "glowIntensity": 100,
+        "shakeAmplitude": 0.2,
+        "shakeFrequency": 1.5,
+        "textColor": "#dd4b4b",
+        "bold": true,
+        "italic": false,
+        "size": 105
       }
-    ]
+    },
+    "/works/90648506/chapters/241089136": {
+      "id": "8f3860d3-8c0f-4089-bc2c-9cfbe96a7e33",
+      "title": "梦遗·初潮",
+      "audio": "音乐/梦遗·初潮.mp3",
+      "lyrics": "音乐/梦遗·初潮.lrc",
+      "triggerText": "",
+      "triggerZone": {
+        "width": 100,
+        "height": 30
+      },
+      "lyricEffects": {
+        "glowColor": "#ff9126",
+        "glowIntensity": 0,
+        "shakeAmplitude": 0,
+        "shakeFrequency": 0,
+        "textColor": "#fff5d9",
+        "bold": true,
+        "italic": false,
+        "size": 100
+      }
+    }
   };
 
   // BEGIN AO3 chapter animations
