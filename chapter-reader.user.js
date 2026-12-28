@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         AO3 章节配乐与浮动歌词
 // @namespace    chapter-studio/alcholk/-2/chapter-reader.user.js
-// @version      1.14.4
+// @version      1.14.5
 // @description  章节配乐与浮动歌词，支持按曲目和歌词行设置文字样式、光晕与逐字微颤。支持正文触发、照片和游动金鱼。
 // @match        https://archiveofourown.org/works/*
 // @match        https://www.ao3-cn.com/works/*
@@ -24,13 +24,23 @@
     "/works/96679441": [
       {
         "id": "0ead3f17-b286-4230-b174-e72678cf7cad",
-        "title": "雨夜翻书",
-        "audio": "音乐/雨夜翻书（版本2）.mp3",
-        "lyrics": "音乐/雨夜翻书（版本2）.lrc",
+        "title": "Solid Dance",
+        "audio": "音乐/Solid Dance.mp3",
+        "lyrics": "音乐/Solid Dance.lrc",
         "triggerText": "",
         "triggerZone": {
           "width": 100,
           "height": 100
+        },
+        "lyricEffects": {
+          "glowColor": "#000000",
+          "glowIntensity": 100,
+          "shakeAmplitude": 0.2,
+          "shakeFrequency": 1.5,
+          "textColor": "#dd4b4b",
+          "bold": true,
+          "italic": false,
+          "size": 105
         }
       },
       {
