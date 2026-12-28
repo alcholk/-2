@@ -17,12 +17,12 @@
   // ==================== 发布者配置区（其他发布者只需修改这里）====================
   // 1. MEDIA_BASE：你的媒体根目录（GitHub Pages 地址，必须以 / 结尾）。
   //    示例（项目站点）：https://<你的用户名>.github.io/<仓库名>/media/
-  const MEDIA_BASE = "https://xinyanwang93-prog.github.io/ao3-lyrics/media/";
+  const MEDIA_BASE = "https://alcholk.github.io/-2/media/";
   //
   // 2. CONFIG_URL：可选。你的远程预设 JSON 地址；留空 "" 则只用下方内联配置。
   //    远程加载成功后，脚本代码完全不用改，发布者只需维护这一个 presets.json。
   //    格式见同目录 presets.example.json。
-  const CONFIG_URL = "https://xinyanwang93-prog.github.io/ao3-lyrics/presets.json";
+  const CONFIG_URL = "https://alcholk.github.io/-2/presets.json";
   // ===========================================================================
 
   // AO3 preset editor format 5（内联预设，作为远程 presets.json 的兜底）
