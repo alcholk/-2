@@ -1,0 +1,40 @@
+{
+  "chapters": {
+    "/works/95113321/chapters/253989476": {
+      "id": "legacy:/works/96679441",
+      "title": "雨夜翻书",
+      "audio": "音乐/雨夜翻书.mp3",
+      "lyrics": "音乐/雨夜翻书.lrc",
+      "triggerText": "这欲望压抑的尽头只有爆发。",
+      "triggerZone": { "width": 100, "height": 43 },
+      "lyricEffects": {
+        "glowColor": "#ff9126",
+        "glowIntensity": 100,
+        "shakeAmplitude": 0.2,
+        "shakeFrequency": 0.8,
+        "textColor": "#fff5d9",
+        "bold": true,
+        "italic": false,
+        "size": 100
+      },
+      "lyricStyles": {
+        "20620:0": { "glowColor": "#eaa157", "textColor": "#f05c5c" },
+        "67410:0": { "textColor": "#f35353" },
+        "139570:0": { "textColor": "#f75e5e" }
+      }
+    }
+  },
+  "animations": {
+    "/works/63298294/chapters/197819821": {
+      "id": "ca668fd2-86b9-4108-9bd0-954464c2f13d",
+      "title": "拍立得1",
+      "templateId": "polaroid",
+      "image": "图片/茄子-拍立得.png",
+      "blackHoldSeconds": 1,
+      "revealSeconds": 3,
+      "triggerText": "茄子",
+      "triggerZone": { "width": 100, "height": 30 },
+      "triggerMode": "click"
+    }
+  }
+}
